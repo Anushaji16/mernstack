@@ -1,0 +1,26 @@
+h1{
+    color:red;
+    text-align: center;
+    background-color: aqua;
+}
+    p{
+        boder:3px;
+        border-style: solid;
+        border-color: aquamarine;
+        
+    }
+    #hi{
+        background-color: violet;
+    }
+    th,td,table{
+        border:3px solid red;
+        border-collapse: collapse;
+    }
+    .class2{
+        background-color:hsl(239, 100%, 54%);
+        border:3px solid black;
+        margin:60px 40px;
+        padding:30px;
+        
+    }
+
